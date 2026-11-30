@@ -486,6 +486,10 @@ label {
 }
 .choice span {
   font-weight: 400;
+  min-width: 0;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  overflow-wrap: break-word;
 }
 .choice strong {
   font-weight: 700;
@@ -586,6 +590,8 @@ label {
 .map {
   display: block;
   width: 100%;
+  max-width: 46rem;
+  margin: 0 auto;
   height: auto;
 }
 .map-land {

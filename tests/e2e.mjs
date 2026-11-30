@@ -34,7 +34,7 @@ const check = (name, ok, info = '') => {
 const browser = await engine.launch()
 const device = { ...devices[deviceName] }
 if (engine === webkit) delete device.defaultBrowserType
-const context = await browser.newContext({ ...device, locale: 'de-DE', acceptDownloads: true, serviceWorkers: 'allow' })
+const context = await browser.newContext({ ...device, locale: 'de-DE', acceptDownloads: true, serviceWorkers: 'allow', bypassCSP: !!process.env.BYPASS_CSP })
 const page = await context.newPage()
 const external = []
 const consoleErrors = []
@@ -42,7 +42,8 @@ page.on('request', (r) => {
   const u = new URL(r.url())
   if (!['data:', 'blob:'].includes(u.protocol) && u.origin !== origin) external.push(r.url())
 })
-page.on('console', (m) => m.type() === 'error' && consoleErrors.push(m.text()))
+// Hinweis von WebKit zur seitenweiten Content-Security-Policy-Report-Only der Website (nicht aus der App) wird ignoriert.
+page.on('console', (m) => m.type() === 'error' && !/delivered in report-only mode/.test(m.text()) && consoleErrors.push(m.text()))
 page.on('pageerror', (e) => consoleErrors.push(String(e)))
 
 async function axe(name) {

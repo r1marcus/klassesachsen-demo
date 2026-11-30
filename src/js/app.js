@@ -332,7 +332,7 @@ function mapSvg() {
     if (text) e.textContent = text
     return e
   }
-  const svg = el('svg', { viewBox: '22 10 396 310', class: 'map', role: 'img', 'aria-labelledby': 'map-title map-desc' })
+  const svg = el('svg', { viewBox: '20 8 432 314', class: 'map', role: 'img', 'aria-labelledby': 'map-title map-desc' })
   svg.append(
     el('title', { id: 'map-title' }, 'Vereinfachte Karte von Sachsen'),
     el('desc', { id: 'map-desc' }, 'Die Quest-Orte Albrechtsburg Meißen, Schloss Moritzburg und Festung Königstein liegen an oder nahe der Elbe rund um Dresden. Die Orte sind unten als Liste aufgeführt.'),
