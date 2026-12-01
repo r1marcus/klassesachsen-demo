@@ -4,7 +4,10 @@ Demonstrator zum Angebot der Rueb Holding UG (haftungsbeschränkt), Rüb Studio,
 „App-Entwicklung klasseSachsen (AT)“ (5. Sächsische Landesausstellung, Albrechtsburg Meißen).
 Er setzt das Grobkonzept im kleinen Maßstab um. Er ist kein Produkt der Auftraggeberin.
 
-Live: https://www.ruebstudio.de/demo/klassesachsen (nicht indexiert: `noindex, nofollow` als Meta-Tag und `X-Robots-Tag`).
+Live: https://www.ruebstudio.de/demo/klassesachsen  
+Quellcode: https://github.com/r1marcus/klassesachsen-demo (EUPL-1.2)
+
+Die Live-Seite ist nicht indexiert: `noindex, nofollow` als Meta-Tag und `X-Robots-Tag`).
 
 ## Inhalt
 
